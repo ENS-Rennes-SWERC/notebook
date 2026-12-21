@@ -36,7 +36,7 @@
 - Changer de problème après 20 minutes sans avancée concrète.
 - Bien **relire l'énoncé** quand on (re)vient sur un problème, même si un coéquipier vient de nous l'expliquer, il est très important de s'assurer qu'on a bien compris la même chose.
 - Bien vérifier **toutes** les affirmations, les siennes et surtout celles données par ses coéquipiers.
-- La correction (dont la complexité) de chaque solution doit être **prouvée** (pas la peine de l'écrire si c'est facile, mais s'assurer qu'on est en mesure de l'expliquer).
+- La correction (dont la complexité) de chaque solution doit être **prouvée** (pas la peine de l'écrire si c'est facile, mais s'assurer qu'on est en mesure de l'expliquer).
 
 ## Avant de coder
 
@@ -55,10 +55,10 @@
 
 | Verdict | Pistes |
 |---|---|
-| Wrong Answer | relire l’énoncé et les contraintes, dépassement d'entier, cas limites, preuve, précision des flottants |
-| Time Limit | complexité, boucle infinie, relire les contraintes, dépassement d'entier, fast IO, gestion du cache, opérations superflues |
-| Runtime Error | asserts, indices, division par zéro, dépassement d'entier, récursion trop profonde |
-| Memory Limit | boucle infinie, taille des structures |
+| Wrong Answer | Relire l’énoncé et les contraintes, `long long`, cas limites, dépassement d'entier sur 64 bits, preuve, précision des flottants |
+| Time Limit | Complexité, boucle infinie, relire les contraintes, dépassement d'entier, fast IO, gestion du cache, opérations superflues |
+| Runtime Error | Un `assert` qui a échoué, indices, division par zéro, dépassement d'entier, récursion trop profonde |
+| Memory Limit | Boucle infinie, complexité spatiale, taille des structures |
 
 - **Imprimer le code** peut importe l'erreur et déboguer sur papier pour libérer la machine.
 - Ne pas resoumettre au hasard si l'ordre de grandeur estimé du temps requis pour trouver un vrai bug est inférieur à 10 min.
@@ -72,9 +72,10 @@
 
 - Communication : rester bref, savoir à tout instant qui fait quoi, où on en est, bien mettre à jour la fiche d'avancement des problèmes
 - Si on connaît les forces et faiblesses de ses coéquipiers, et qu'on a lu un problème portant sur un thème où un autre est meilleur, lui faire rapidement savoir (sans l'inciter à y réfléchir, simplement lui informer de son existence).
-- Ne pas trop se reposer sur ses coéquipiers (typiquement sur l'implem ou des thèmes qui ont vaguement l'air classique), si besoin demander si il ou elle sait faire X avec X simple et bien formulé, mais ne pas monopoliser son attention. On peut en revanche proposer son aide aux autres, par exemple si on les sent en difficulté.
+- Ne pas trop se reposer sur ses coéquipiers (typiquement sur l'implem ou des thèmes qui ont vaguement l'air classique), si besoin demander si il ou elle sait faire X avec X simple et bien formulé, mais ne pas monopoliser son attention.
+- Proposer son aide aux autres, par exemple si on les sent en difficulté.
 - Se manifester si on a changé de problème cible.
 - Ne pas demander à un coéquipier de venir nous aider à réfléchir sur un problème (sauf éventuellement au moment du freeze). Soit les requêtes sont précises, soit c'est celui qui est disposé à aider qui demande si quelqu'un a besoin d'aide.
-- Réfléchir par soi-même avant de solliciter un coéquipier. Si c'est pour un problème de compréhension d'énoncé, **demander une clarification aux orgas** directement.
+- Réfléchir par soi-même avant de solliciter un coéquipier. Si c'est pour un problème de compréhension d'énoncé, **demander une clarification aux orgas** directement au moindre doute (formuler la question de sorte à ce qu'ils soient obligés de répondre, par ex en mentionnant un terme précis de l'énoncé dans son contexte et plusieurs interprétations possibles).
 - Ne pas critiquer les méthodes ou les performances de ses coéquipiers (s'il y a un problème à ce niveau-là, il fallait le régler avant l'épreuve).
 - Boire, manger, aller aux toilettes..., faire une courte pause si on bloque.
