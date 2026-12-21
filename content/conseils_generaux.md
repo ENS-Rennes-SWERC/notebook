@@ -22,9 +22,10 @@
 
 ## Pendant l’épreuve
 
-- Maintenir une fiche d'avancement de tous problèmes : une colonne par membre de de l'équipe et une colonne de commentaires restant très succinte (thèmes principaux, observations clés), on raye les problèmes résolus, on met un "V" sur les problèmes qu'on pense pouvoir implémenter, on écrit "lu" après avoir lu un énoncé, on met un "~" si on a commencé à réfléchir sérieusement au problème.
+- Maintenir une fiche d'avancement de tous problèmes : une colonne par membre de l'équipe et une colonne de commentaires restant très succinte (thèmes principaux, observations clés), on raye les problèmes résolus, on met un "V" sur les problèmes qu'on pense pouvoir implémenter, on écrit "lu" après avoir lu un énoncé, on met un "~" si on a commencé à réfléchir sérieusement au problème.
 - Réfléchir sur papier avant de prendre le clavier à un coéquipier : correction, complexité, cas limites.
 - Minimiser le temps où l’ordinateur reste inoccupé (si personne ne s'en sert, on peut l'utiliser pour coder un algo naïf, tester des petits cas, ...).
+- Ne pas réfléchir à un autre problème si on pense avoir trouvé une solution et que l'ordinateur est libre, et ce même (et surtout) si l'implem est difficile.
 - Si une implémentation s’éternise, céder la place et reprendre sur papier.
 - S'assurer d'avoir bien lu tous les problèmes avant le gel des scores, même s'ils n'ont été résolus par personne. Les plus simples des problèmes les plus durs sont parfois beaucoup résolus pendant le gel. De manière générale, le scoreboard n'est pas un très bon indicateur pour classer les problèmes les plus difficiles.
 - Ne pas hésiter à demander des clarifications d'énoncé, les approximations et erreurs de compréhension coûtent souvent très cher.
