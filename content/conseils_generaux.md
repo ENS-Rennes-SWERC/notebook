@@ -1,6 +1,6 @@
 # ICPC : fiche d’équipe
 
-**3 personnes, 1 ordinateur, en général 5 heures.** La ressource rare est le temps machine.
+**Format : 3 personnes, 1 ordinateur, 5 heures.** La ressource rare est le temps machine.
 
 ## Début d’épreuve (~20 premières minutes)
 
