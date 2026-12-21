@@ -50,19 +50,42 @@
 - [ ] Tous les exemples passent, et ce dans le format de sortie exact avec les printf/cout de débogage retirés.
 - [ ] Cas limites : petits n, grands n, `long long`, indices, frontières entre différents cas.
 - [ ] Cas particuliers : hypothèses, égalités, non-connexité, etc.
-- [ ] Tableaux assez grands, variables globales réinitialisées entre les tests.
+- [ ] Vérifier l'implem : les boucles terminent, les tableaux sont assez grands, les variables (ré)initialisées à chaque test.
+- [ ] Bien soumettre le bon fichier
 
 ## En cas de rejet
 
+- **Imprimer le code** peu importe l'erreur et déboguer sur papier pour libérer la machine.
+- Ne pas resoumettre "au hasard" si l'ordre de grandeur estimé du temps requis pour trouver un vrai bug est inférieur à 10 min.
+
+Checklist de debogage : 
+- [ ] Relire l'énoncé en entier, ainsi que les contraintes et les exemples. Y a-t-il des points légèrement flous ? Demander une clarification si nécessaire.
+- [ ] Les indices sont-ils bien gérés ?
+- [ ] Est-ce que tous les cas sont bien traités ?
+- [ ] L'implémentation correspond-elle bien au pseudo-code ?
+- [ ] Toutes les variables sont-elles bien initialisées ?
+- [ ] Les variables globales sont-elles bien réinitialisées ?
+- [ ] Est-il possible que les entiers soient trop grands même pour des `long long` ?
+- [ ] Les flottants sont-ils bien gérés ?
+- [ ] Bien vérifier qu'il n'y a pas d'inversion entre certaines variables, typiquement i et j, n et m, etc.
+- [ ] Réfléchir à de nouveaux cas spéciaux qui pourraient arriver.
+- [ ] S'assurer du fonctionnement et de la syntaxe des fonctions de la STL. Ex : lower_bound(set) au lieu de set.lower_bound.
+- [ ] Vérifier le format de sortie (espaces, saut de ligne, caractères spéciaux, ...)
+- [ ] Est-ce le bon fichier qui a été soumis ?
+- [ ] Expliquer la solution à un coéquipier.
+- [ ] Faire vérifier le code par un coéquipier.
+- [ ] Générer des tests, à la main ou en comparant avec un algo naïf.
+- [ ] Ajouter des `assert`/boucles infinies/sur-allocation mémoire dans des cas qui ne sont pas censés arriver, éventuellement resubmit avec ces ajouts.
+- [ ] Faire une pause et réfléchir à une implémentation différente de la même idée, tout recoder de zéro.
+
+Autres pistes en fonction du verdict :
+
 | Verdict | Pistes |
 |---|---|
-| Wrong Answer | Relire l’énoncé et les contraintes, `long long`, cas limites, dépassement d'entier sur 64 bits, preuve, précision des flottants |
-| Time Limit | Complexité, boucle infinie, relire les contraintes, dépassement d'entier, fast IO, gestion du cache, opérations superflues |
-| Runtime Error | Un `assert` qui a échoué, indices, division par zéro, dépassement d'entier, récursion trop profonde |
+| Wrong Answer | passer aux `long long`, vérifier les cas limites, revoir les preuves, précision des flottants |
+| Time Limit | chercher une boucle infinie, vérifier la complexité, passage par valeur/référence, améliorer la gestion du cache, changer les rb trees en tableau ou hashmaps, factoriser le code, supprimer des opérations superflues, essayer de faire de nouvelles observations pour réduire la constante, changer les `long long` en `int` et les `vector` en `array` ou en `bitset`, pragmas et `scanf` |
+| Runtime Error | Un `assert` qui a échoué, une mauvaise gestion d'indices, une division ou un modulo par zéro, une récursion infinie, des itérateurs invalidés, une récursion qui utilise beaucoup de mémoire |
 | Memory Limit | Boucle infinie, complexité spatiale, taille des structures |
-
-- **Imprimer le code** peut importe l'erreur et déboguer sur papier pour libérer la machine.
-- Ne pas resoumettre au hasard si l'ordre de grandeur estimé du temps requis pour trouver un vrai bug est inférieur à 10 min.
 
 ## Fin d’épreuve
 
