@@ -56,7 +56,7 @@
 ## En cas de rejet
 
 - **Imprimer le code** peu importe l'erreur et déboguer sur papier pour libérer la machine.
-- Ne pas resoumettre "au hasard" si l'ordre de grandeur estimé du temps requis pour trouver un vrai bug est inférieur à 10 min.
+- Si le bug peut probablement être trouvé en moins de 10 min, le chercher au lieu de resoumettre au hasard.
 
 Checklist de debogage : 
 - [ ] Relire l'énoncé en entier, ainsi que les contraintes et les exemples. Y a-t-il des points légèrement flous ? Demander une clarification si nécessaire.
