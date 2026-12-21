@@ -23,6 +23,7 @@
 ## Pendant l’épreuve
 
 - Maintenir une fiche d'avancement de tous problèmes : une colonne par membre de l'équipe et une colonne de commentaires restant très succinte (thèmes principaux, observations clés), on raye les problèmes résolus, on met un "V" sur les problèmes qu'on pense pouvoir implémenter, on écrit "lu" après avoir lu un énoncé, on met un "~" si on a commencé à réfléchir sérieusement au problème.
+- Bien **lire l'énoncé** quand on (re)vient sur un problème, même si un coéquipier vient de nous l'expliquer.
 - Réfléchir sur papier avant de prendre le clavier à un coéquipier : correction, complexité, cas limites.
 - Minimiser le temps où l’ordinateur reste inoccupé (si personne ne s'en sert, on peut l'utiliser pour coder un algo naïf, tester des petits cas, ...).
 - Ne pas réfléchir à un autre problème si on pense avoir trouvé une solution et que l'ordinateur est libre, et ce même (et surtout) si l'implem est difficile.
@@ -33,7 +34,7 @@
 
 ## Si on bloque
 
-- Bien **relire l'énoncé** quand on (re)vient sur un problème, même si un coéquipier vient de nous l'expliquer, il est très important de s'assurer qu'on a bien compris la même chose.
+- Au moindre doute sur un énoncé, **demander une clarification aux orgas**. Formuler la question de sorte à ce qu'ils soient obligés de répondre, par ex en mentionnant un terme précis de l'énoncé dans son contexte et plusieurs interprétations possibles.
 - Bien vérifier **toutes** les affirmations, les siennes et surtout celles données par ses coéquipiers.
 - Changer de problème après 20 minutes sans avancée concrète.
 
@@ -71,11 +72,10 @@
 ## Esprit d’équipe
 
 - Communication : rester bref, savoir à tout instant qui fait quoi, où on en est, bien mettre à jour la fiche d'avancement des problèmes
-- Si on connaît les forces et faiblesses de ses coéquipiers, et qu'on a lu un problème portant sur un thème où un autre est meilleur, lui faire rapidement savoir (sans l'inciter à y réfléchir, simplement lui informer de son existence).
-- Ne pas trop se reposer sur ses coéquipiers (typiquement sur l'implem ou des thèmes qui ont vaguement l'air classique), si besoin demander si il ou elle sait faire X avec X simple et bien formulé, mais ne pas monopoliser son attention.
-- Proposer son aide aux autres, par exemple si on les sent en difficulté.
 - Se manifester si on a changé de problème cible.
+- Proposer son aide aux autres, par exemple si on les sent en difficulté.
 - Ne pas demander à un coéquipier de venir nous aider à réfléchir sur un problème (sauf éventuellement au moment du freeze). Soit les requêtes sont précises, soit c'est celui qui est disposé à aider qui demande si quelqu'un a besoin d'aide.
-- Réfléchir par soi-même avant de solliciter un coéquipier. Si c'est pour un problème de compréhension d'énoncé, **demander une clarification aux orgas** directement au moindre doute (formuler la question de sorte à ce qu'ils soient obligés de répondre, par ex en mentionnant un terme précis de l'énoncé dans son contexte et plusieurs interprétations possibles).
+- Si on connaît les forces et faiblesses de ses coéquipiers, et qu'on a lu un problème portant sur un thème où un autre est meilleur, lui faire rapidement savoir (sans l'inciter à y réfléchir, simplement lui informer de son existence).
+- Ne pas trop se reposer sur ses coéquipiers (typiquement sur l'implem ou des thèmes qui ont vaguement l'air classique), si besoin demander s'il sait faire X avec X simple et bien formulé, mais ne pas monopoliser son attention, et faire l'effort de réfléchir par soi-même avant de le solliciter.
 - Ne pas critiquer les méthodes ou les performances de ses coéquipiers (s'il y a un problème à ce niveau-là, il fallait le régler avant l'épreuve).
 - Boire, manger, aller aux toilettes..., faire une courte pause si on bloque.
