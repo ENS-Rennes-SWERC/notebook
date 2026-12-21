@@ -67,10 +67,10 @@ Checklist de debogage :
 - [ ] Les variables globales sont-elles bien réinitialisées ?
 - [ ] Est-il possible que les entiers soient trop grands même pour des `long long` ?
 - [ ] Les flottants sont-ils bien gérés ?
-- [ ] Bien vérifier qu'il n'y a pas d'inversion entre certaines variables, typiquement i et j, n et m, etc.
-- [ ] Réfléchir à de nouveaux cas spéciaux qui pourraient arriver.
-- [ ] S'assurer du fonctionnement et de la syntaxe des fonctions de la STL. Ex : lower_bound(set) au lieu de set.lower_bound.
+- [ ] Il n'y a pas d'inversion entre certaines variables ? typiquement i et j, n et m, etc.
+- [ ] S'assurer du fonctionnement et de la syntaxe des fonctions de la stl. Typiquement lower_bound(set) au lieu de set.lower_bound().
 - [ ] Vérifier le format de sortie (espaces, saut de ligne, caractères spéciaux, ...)
+- [ ] N'y a-t-il vraiment pas d'autres cas spéciaux qui pourraient arriver ? Formaliser davantage les preuves.
 - [ ] Est-ce le bon fichier qui a été soumis ?
 - [ ] Expliquer la solution à un coéquipier.
 - [ ] Faire vérifier le code par un coéquipier.
