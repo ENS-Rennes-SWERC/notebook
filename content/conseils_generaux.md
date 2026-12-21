@@ -8,13 +8,13 @@
   - (A) : les 4 premiers problèmes (A,B,C,D)
   - (B) : les 4 derniers problèmes (typiquement I,J,K,L)
   - (C) : les problèmes du milieu (typiquement E,F,G,H)
-- (A) et (B) commencent à lire les problèmes, pendant que (C) ouvre la session, se connecte au judge et prépare l’environnement ainsi que le template.
+- (A) et (B) commencent à lire les problèmes (rapidement, sans prendre de notes pour le moment), pendant que (C) ouvre la session, se connecte au judge et prépare l’environnement ainsi que le template.
 - La lecture s'organise ainsi : 
   - (A) lit les problèmes dans l'ordre en commençant par le début.
   - (B) lit les problèmes dans l'ordre inverse en commençant par la fin.
   - Une fois que (C) a fini d'écrire le template, il regarde le scoreboard pour voir s'il y a déjà eu des résolutions. S'il n'y en a pas eu, il lit les problèmes de sa section dans l'ordre (ou plus loin si (A) a déjà terminé la lecture de sa section).
   - S'il y a eu une résolution sur le problème X : 
-    - Si le problème appartient à le section de (A) et que (A) n'a pas de piste sérieuse sur un autre problème, (A) va sur X.
+    - Si le problème appartient à la section de (A) et que (A) n'a pas de piste sérieuse sur un autre problème, (A) va sur X.
     - idem pour (B).
     - Sinon c'est celui qui a regardé le scoreboard qui s'en occupe.
 - Coder une solution dès qu'on l'a trouvée (même si elle semble longue à écrire). Si quelqu'un d'autre est déjà sur le pc, donner la priorité à celui qui pense avoir le problème le plus simple pour que l'autre réfléchisse à son implem ou lise d'autres problèmes.
@@ -22,30 +22,33 @@
 
 ## Pendant l’épreuve
 
+- Maintenir une fiche d'avancement de tous problèmes : une colonne par membre de de l'équipe et une colonne de commentaires restant très succinte (thèmes principaux, observations clés), on raye les problèmes résolus, on met un "V" sur les problèmes qu'on pense pouvoir implémenter, on écrit "lu" après avoir lu un énoncé, on met un "~" si on a commencé à réfléchir sérieusement au problème.
 - Réfléchir sur papier avant de prendre le clavier à un coéquipier : correction, complexité, cas limites.
 - Minimiser le temps où l’ordinateur reste inoccupé (si personne ne s'en sert, on peut l'utiliser pour coder un algo naïf, tester des petits cas, ...).
 - Si une implémentation s’éternise, céder la place et reprendre sur papier.
+- S'assurer d'avoir bien lu tous les problèmes avant le gel des scores, même s'ils n'ont été résolus par personne. Les plus simples des problèmes les plus durs sont parfois beaucoup résolus pendant le gel. De manière générale, le scoreboard n'est pas un très bon indicateur pour classer les problèmes les plus difficiles.
+- Ne pas hésiter à demander des clarifications d'énoncé, les approximations et erreurs de compréhension coûtent souvent très cher.
+- Souvent on a juste un petit carnet au format A5 comme brouillon. Vous pouvez aussi imprimer des fichiers (presque) vides pour avoir des feuilles A4 de brouillon supplémentaires.
 
 ## Si on bloque
 
-- [] Changer de problème après 20 minutes sans avancée concrète.
-- [] Bien **relire l'énoncé** quand on (re)vient sur un problème, même si un coéquipier vient de nous l'expliquer, il est très important de s'assurer qu'on a bien compris la même chose.
-- [] Bien vérifier **toutes** les affirmations, les siennes et surtout celles données par ses coéquipiers.
-- [] La correction (dont la complexité) de chaque solution doit être **prouvée** (pas la peine de l'écrire si c'est facile, mais s'assurer qu'on est en mesure de l'expliquer).
+- Changer de problème après 20 minutes sans avancée concrète.
+- Bien **relire l'énoncé** quand on (re)vient sur un problème, même si un coéquipier vient de nous l'expliquer, il est très important de s'assurer qu'on a bien compris la même chose.
+- Bien vérifier **toutes** les affirmations, les siennes et surtout celles données par ses coéquipiers.
+- La correction (dont la complexité) de chaque solution doit être **prouvée** (pas la peine de l'écrire si c'est facile, mais s'assurer qu'on est en mesure de l'expliquer).
 
 ## Avant de coder
 
-- [] Vérifier toutes les affirmations, certaines sont peut-être fausses, notamment sur des cas traités à la main.
-- [] Si une solution est délicate, commencer par faire un pseudo code sur feuille blanche ou l'expliquer à un coéquipier.
-- [] Si le code semble compliqué, réfléchir 5 min pour le simplifier au maximum et essayer de faire de nouvelles observations simplificatrices.
+- [ ] **Vérifier** toutes les affirmations, certaines sont peut-être fausses, notamment sur des cas traités à la main.
+- [ ] Si une solution est délicate, commencer par faire un pseudo code sur feuille blanche ou l'expliquer à un coéquipier.
+- [ ] Si le code semble compliqué, réfléchir 5 min de plus pour le **simplifier** au maximum et essayer de faire de nouvelles observations simplificatrices.
 
 ## Avant de soumettre
 
-- [ ] Tous les exemples passent.
+- [ ] Tous les exemples passent, et ce dans le format de sortie exact avec les printf/cout de débogage retirés.
 - [ ] Cas limites : petits n, grands n, `long long`, indices, frontières entre différents cas.
-- [ ] Cas particuliers : vérifier les hypothèses, égalités, graphe non connexe, etc.
+- [ ] Cas particuliers : hypothèses, égalités, non-connexité, etc.
 - [ ] Tableaux assez grands, variables globales réinitialisées entre les tests.
-- [ ] Format de sortie exact, affichages de débogage retirés.
 
 ## En cas de rejet
 
@@ -56,24 +59,21 @@
 | Runtime Error | asserts, indices, division par zéro, dépassement d'entier, récursion trop profonde |
 | Memory Limit | boucle infinie, taille des structures |
 
-- **Imprimer le code** et déboguer sur papier pour libérer la machine.
-- Ne pas resoumettre au hasard : chaque rejet coûte 20 minutes de pénalité si le problème est finalement résolu.
+- **Imprimer le code** peut importe l'erreur et déboguer sur papier pour libérer la machine.
+- Ne pas resoumettre au hasard si l'ordre de grandeur estimé du temps requis pour trouver un vrai bug est inférieur à 10 min.
 
 ## Fin d’épreuve
 
 - À une heure de la fin, choisir ensemble les problèmes encore réalistes.
 - Se concentrer à deux sur un même problème : dès qu'on a une moitié de solution, l'un des deux codes les grandes lignes de la solution pour qu'il soit rapide de la compléter dès qu'on obtient les éléments manquants.
-- Mieux vaut un problème fini que trois presque finis.
 
 ## Esprit d’équipe
 
-- Communiquer brièvement : qui fait quoi, où on en est.
-- Ne pas chercher de coupable après un bug.
-- Boire, manger, faire une courte pause si l’on bloque.
-
-## À préparer avant le jour J
-
-- Définir les rôles (mathématiques, graphes, implémentation…).
-- Préparer un document de référence testé, au format autorisé par le concours.
-- S’entraîner à trois sur un seul ordinateur, en conditions réelles.
-- Lire le règlement de votre compétition : langages, pénalités et matériel autorisé.
+- Communication : rester bref, savoir à tout instant qui fait quoi, où on en est, bien mettre à jour la fiche d'avancement des problèmes
+- Si on connaît les forces et faiblesses de ses coéquipiers, et qu'on a lu un problème portant sur un thème où un autre est meilleur, lui faire rapidement savoir (sans l'inciter à y réfléchir, simplement lui informer de son existence).
+- Ne pas trop se reposer sur ses coéquipiers (typiquement sur l'implem ou des thèmes qui ont vaguement l'air classique), si besoin demander si il ou elle sait faire X avec X simple et bien formulé, mais ne pas monopoliser son attention. On peut en revanche proposer son aide aux autres, par exemple si on les sent en difficulté.
+- Se manifester si on a changé de problème cible.
+- Ne pas demander à un coéquipier de venir nous aider à réfléchir sur un problème (sauf éventuellement au moment du freeze). Soit les requêtes sont précises, soit c'est celui qui est disposé à aider qui demande si quelqu'un a besoin d'aide.
+- Réfléchir par soi-même avant de solliciter un coéquipier. Si c'est pour un problème de compréhension d'énoncé, **demander une clarification aux orgas** directement.
+- Ne pas critiquer les méthodes ou les performances de ses coéquipiers (s'il y a un problème à ce niveau-là, il fallait le régler avant l'épreuve).
+- Boire, manger, aller aux toilettes..., faire une courte pause si on bloque.
