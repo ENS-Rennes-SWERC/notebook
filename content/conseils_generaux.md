@@ -75,7 +75,7 @@
 - Se manifester si on a changé de problème cible.
 - Proposer son aide aux autres, par exemple si on les sent en difficulté.
 - Ne pas demander à un coéquipier de venir nous aider à réfléchir sur un problème (sauf éventuellement au moment du freeze). Soit les requêtes sont précises, soit c'est celui qui est disposé à aider qui demande si quelqu'un a besoin d'aide.
-- Si on connaît les forces et faiblesses de ses coéquipiers, et qu'on a lu un problème portant sur un thème où un autre est meilleur, lui faire rapidement savoir (sans l'inciter à y réfléchir, simplement lui informer de son existence).
 - Ne pas trop se reposer sur ses coéquipiers (typiquement sur l'implem ou des thèmes qui ont vaguement l'air classique), si besoin demander s'il sait faire X avec X simple et bien formulé, mais ne pas monopoliser son attention, et faire l'effort de réfléchir par soi-même avant de le solliciter.
+- Si on connaît les forces et faiblesses de ses coéquipiers, et qu'on a lu un problème portant sur un thème où un autre est meilleur, lui faire rapidement savoir (sans l'inciter à y réfléchir, simplement lui informer de son existence).
 - Ne pas critiquer les méthodes ou les performances de ses coéquipiers (s'il y a un problème à ce niveau-là, il fallait le régler avant l'épreuve).
 - Boire, manger, aller aux toilettes..., faire une courte pause si on bloque.
