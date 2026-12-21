@@ -87,9 +87,9 @@ Autres pistes en fonction du verdict :
 | Runtime Error | Un `assert` qui a échoué, une mauvaise gestion d'indices, une division ou un modulo par zéro, une récursion infinie, des itérateurs invalidés, une récursion qui utilise beaucoup de mémoire |
 | Memory Limit | Boucle infinie, complexité spatiale, taille des structures |
 
-## Fin d’épreuve
+## Fin d’épreuve (une heure avant la fin, à partir du gel des scores)
 
-- À une heure de la fin, choisir ensemble les problèmes encore réalistes.
+- Choisir ensemble les problèmes encore réalistes.
 - Se concentrer à deux sur un même problème : dès qu'on a une moitié de solution, l'un des deux codes les grandes lignes de la solution pour qu'il soit rapide de la compléter dès qu'on obtient les éléments manquants.
 
 ## Esprit d’équipe
