@@ -34,7 +34,7 @@
 
 ## Si on bloque
 
-- Au moindre doute sur un énoncé, **demander une clarification aux orgas**. Formuler la question de sorte à ce qu'ils soient obligés de répondre, par ex en mentionnant un terme précis de l'énoncé dans son contexte et plusieurs interprétations possibles.
+- Au moindre doute sur un énoncé, **demander une clarification aux orgas**. Formuler une question claire en expliquant précisément pourquoi l'énoncé ne permet pas de trancher, de sorte à maximiser les chances qu'ils répondent, par ex en mentionnant un terme précis de l'énoncé dans son contexte et plusieurs interprétations possibles.
 - Bien vérifier **toutes** les affirmations, les siennes et surtout celles données par ses coéquipiers.
 - Changer de problème après 20 minutes sans avancée concrète.
 
