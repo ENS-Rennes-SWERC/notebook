@@ -33,14 +33,14 @@
 
 ## Si on bloque
 
-- Changer de problème après 20 minutes sans avancée concrète.
 - Bien **relire l'énoncé** quand on (re)vient sur un problème, même si un coéquipier vient de nous l'expliquer, il est très important de s'assurer qu'on a bien compris la même chose.
 - Bien vérifier **toutes** les affirmations, les siennes et surtout celles données par ses coéquipiers.
-- La correction (dont la complexité) de chaque solution doit être **prouvée** (pas la peine de l'écrire si c'est facile, mais s'assurer qu'on est en mesure de l'expliquer).
+- Changer de problème après 20 minutes sans avancée concrète.
 
 ## Avant de coder
 
 - [ ] **Vérifier** toutes les affirmations, certaines sont peut-être fausses, notamment sur des cas traités à la main.
+- [ ] La correction (dont la complexité) de chaque solution doit être **prouvée** (pas la peine de l'écrire si c'est facile, mais s'assurer qu'on est en mesure de l'expliquer).
 - [ ] Si une solution est délicate, commencer par faire un pseudo code sur feuille blanche ou l'expliquer à un coéquipier.
 - [ ] Si le code semble compliqué, réfléchir 5 min de plus pour le **simplifier** au maximum et essayer de faire de nouvelles observations simplificatrices.
 
