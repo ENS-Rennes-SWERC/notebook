@@ -13,7 +13,8 @@ Contribuer :
 1. **Cloner** : Ouvrir VS Code et faire `Ctrl+Maj+P` puis "Git: Clone" -> "Clone from GitHub" et se connecter sur la page navigateur qui s'ouvre.
 2. **Créer une branche** (facultatif) : Si vous voulez modifier un fichier, il est conseillé de le faire dans une branche à part pour qu'il soit plus simple de revenir en arrière si besoin. Pour ce faire, cliquez sur le nom de la branche (en bas à gauche de l'écran) puis sur "Create new branch...".
 3. **Enregistrer les modifications** : Dans l'onglet "Source Control" (sur la barre latérale à gauche de l'écran), ajouter chaque fichier de la rubrique "Changes" que vous voulez enregistrer avec le "+", puis écrire un message et cliquer sur "Commit".
-4. **Envoyer** : Cliquer sur les 3 petits points à côté de "Changes" et faire "Branch->Bublish Branch" (si vous avez créé une nouvelle branche), puis "Create Pull Request".
+4. **Envoyer** : Cliquer sur les 3 petits points à côté de "Changes" et faire "Branch->Bublish Branch"
+5. **Pull Request** : Vous pouvez ensuite créer la pull request directement depuis VS Code en utilisant l'extension "GitHub Pull Requests" et en cliquant sur "Create Pull Request". Sinon, vous pouvez aussi le faire directement en passant par le site de GitHub.
 
 Règles :
 - Utiliser des tabulations équivalentes à 2 espaces 
