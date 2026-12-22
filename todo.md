@@ -1,4 +1,4 @@
-# TODO : 
+# TODO
 - rajouter les algos du kactl qu'on connaît.
 - rajouter les algos ci-dessous (faire des scéances sur ceux qu'on connaît pas).
 - ajouter des fichiers complémentaires et améliorer les commentaires des fichiers déjà présents.
