@@ -15,7 +15,7 @@ __builtin_ctz(x); // nombre de trailing zeroes
  x ^ (1<<k) // pour l'inverser
  x & (x-1) // pour désactiver le dernier bit non nul de x
  x & (x-1) == 0 // pour tester si x est une puissance de 2
- x | (x-1) // pour transformer les trainling zeroes en trainling ones
+ x | (x-1) // pour transformer les trailing zeroes en des '1'
  31 - __builtin_clz(x) // floor(log2(x)), si x > 0
 __builtin_ctz(x&-x) // v2(x), si x > 0
 	

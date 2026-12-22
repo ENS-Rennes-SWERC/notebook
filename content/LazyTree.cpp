@@ -1,14 +1,18 @@
 /** LAZY SEGMENT TREE
  * intervalles [L, R)
- * si pas besoin de add, retirer la fonction add ainsi que toutes les lignes avec // add
+ * si pas besoin de add, retirer la fonction add et les lignes avec // add
  * f_range doit coincider avec f lorsque R = L+1
  * statut : testé sur CSES
 **/
 struct LazyTree {
 	using T = ll;
 	static constexpr T neutral = 0ll;
-	static constexpr auto f = [](T a, T b) { return a + b; };
-	static constexpr auto f_range = [](int L, int R, T x) { return (R - L) * x; };
+	static constexpr auto f = [](T a, T b) { 
+		return a + b;
+	};
+	static constexpr auto f_range = [](int L, int R, T x) { 
+		return (R - L) * x;
+	};
 	static constexpr T neutradd = 0ll; // add
 	static constexpr auto f_add = f; // add
 	static constexpr auto f_add_range = f_range; // add
