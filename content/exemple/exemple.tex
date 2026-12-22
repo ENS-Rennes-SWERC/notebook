@@ -1,0 +1,18 @@
+% ===============================================================
+% Template de chapitre : dans content/<theme>/<theme>.tex
+% ===============================================================
+\section{Exemple de Chapitre}
+
+% --- Code C++ : \algo{titre}{hash}{fichier} ---
+\algo{Somme}
+     {42}% hash (laisser vide si pas encore calculé)
+     {content/exemple/Sum.cpp}
+
+% --- Fragment de maths : fichier .tex sans préambule ---
+\subsection{Rappel de maths}
+\input{content/exemple/Notation.tex}
+
+% --- Texte ou formule directement ici ---
+\begin{prop}
+$\displaystyle \binom{n}{k} = \binom{n-1}{k-1} + \binom{n-1}{k}$.
+\end{prop}

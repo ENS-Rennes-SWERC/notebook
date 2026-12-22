@@ -1,0 +1,124 @@
+% ===============================================================
+% notebook.tex : fichier principal du notebook
+%   Compilation : pdflatex notebook.tex
+%   (ou LaTeX Workshop dans VSCode, qui utilise latexmk)
+%   Les chapitres sont dans content/<theme>/<theme>.tex
+% ===============================================================
+% !TEX program = pdflatex
+\documentclass[8pt,a4paper,landscape]{extarticle}
+
+% ---------- Paquets ----------
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage[margin=0.8cm,top=1.3cm,bottom=1.2cm]{geometry}
+\usepackage{multicol}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{listings}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{etoolbox}
+\usepackage{hyperref}
+
+% ---------- Réglages généraux ----------
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+\setlength{\columnsep}{0.6cm}
+\setlength{\columnseprule}{0.2pt}
+\hypersetup{hidelinks}
+
+% En-tête et pied de page (à adapter)
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{\small SWERC -- ENS Rennes}
+\rhead{\small\leftmark}
+\cfoot{\small\thepage}
+\renewcommand{\headrulewidth}{0.2pt}
+
+% Titres
+\setcounter{secnumdepth}{1}
+\setcounter{tocdepth}{2}
+
+\titleformat{\section}{\bfseries\large}{\thesection.}{0.4em}{}
+  [{\vspace{-1pt}\titlerule[0.8pt]}]
+\titlespacing*{\section}{0pt}{4pt}{3pt}
+% Sous-section : titre à gauche, ligne sur toute la largeur de la
+% colonne. Le hash est placé à droite par \algo (voir plus bas).
+\titleformat{\subsection}{\bfseries\normalsize}
+    {}{0pt}{}[\titlerule]
+\titlespacing*{\subsection}{0pt}{4pt}{2pt}
+\renewcommand{\sectionmark}[1]{\markboth{#1}{}}
+
+% ---------- Style du code C++ ----------
+\lstdefinestyle{cpp}{
+  language=C++,
+  basicstyle=\ttfamily\scriptsize,
+  keywordstyle=\bfseries,
+  commentstyle=\itshape\color{gray},
+  breaklines=true,
+  breakatwhitespace=false,
+  columns=fullflexible,
+  keepspaces=true,
+  tabsize=2,
+  showstringspaces=false,
+  xleftmargin=0pt,
+  aboveskip=1pt,
+  belowskip=2pt,
+  inputencoding=utf8,
+  extendedchars=true,
+  literate={é}{{\'e}}1 {è}{{\`e}}1 {ê}{{\^e}}1 {à}{{\`a}}1
+           {ç}{{\c c}}1 {ù}{{\`u}}1 {î}{{\^i}}1 {ô}{{\^o}}1
+           {É}{{\'E}}1 {ï}{{\¨i}}1,
+}
+\lstset{style=cpp}
+
+% Nom du sommaire (après le chargement de babel)
+\AtBeginDocument{\renewcommand{\contentsname}{Sommaire}}
+
+% ---------- Macros ----------
+% \algohead{titre}{hash} : titre à gauche, hash à droite, puis
+% une ligne horizontale. Le hash peut être vide : {}
+\newcommand{\algohead}[2]{%
+  \subsection[#1]{#1\hfill
+    \ifstrempty{#2}{}{{\mdseries\ttfamily\small #2}}}%
+}
+
+% \algo{titre}{hash}{chemin/vers/fichier.cpp}
+%   - le chemin est relatif à ce fichier (notebook.tex)
+\newcommand{\algo}[3]{%
+  \algohead{#1}{#2}%
+  \lstinputlisting{#3}%
+}
+
+% \algolang{titre}{hash}{fichier}{langage} : autre langage
+\newcommand{\algolang}[4]{%
+  \algohead{#1}{#2}%
+  \lstinputlisting[language=#4]{#3}%
+}
+
+% Environnements de maths
+\newtheorem*{thm}{Théorème}
+\newtheorem*{prop}{Propriété}
+\newcommand{\NN}{\mathbb{N}}
+\newcommand{\ZZ}{\mathbb{Z}}
+\newcommand{\RR}{\mathbb{R}}
+
+% ===============================================================
+\begin{document}
+
+\begin{multicols*}{3}
+% ---------- Sommaire ----------
+{\small\tableofcontents}
+
+% ---------- Chapitres ----------
+%\input{content/exemple/exemple.tex}
+\input{content/contest/contest.tex}
+\input{content/structures/structures.tex}
+\input{content/graphes/graphes.tex}
+\input{content/arbres/arbres.tex}
+\input{content/arithmetique/arithmetique.tex}
+\input{content/divers/divers.tex}
+\end{multicols*}
+
+\end{document}

@@ -1,7 +1,8 @@
 /** Kosaraju
- * Entrées : g, g_ tableau de liste d'adj de resp graphe et graphe miroir.
- * Sortie : liste des composantes fortement connexes dans l'ordre topologique
- *    (cycles[0] n'a pas de prédécesseur)
+ * Entrées : g, g_ tableau de liste d'adj de resp. graphe et
+ * 		graphe miroir.
+ * Sortie : liste des composantes fortement connexes dans
+ * 		l'ordre topologique (cycles[0] n'a pas de prédécesseur)
  * Complexité : O(V+E)
  * Statut : testé sur CSES
 **/

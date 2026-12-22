@@ -4,22 +4,30 @@ Fiche de pompe pour le SWERC
 Contribuer : 
 1. **Cloner** : Ouvrir VS Code et faire `Ctrl+Maj+P` puis "Git: Clone" -> "Clone from GitHub" et se connecter sur la page navigateur qui s'ouvre.
 2. **Créer une branche** (facultatif) : Si vous voulez modifier un fichier, il est conseillé de le faire dans une branche à part pour qu'il soit plus simple de revenir en arrière si besoin. Pour ce faire, cliquez sur le nom de la branche (en bas à gauche de l'écran) puis sur "Create new branch...".
-3. **Enregistrer les modifications** : Dans l'onglet "Source Control" (sur la barre latérale à gauche de l'écran), ajouter chaque fichier de la rubrique "Changes" que vous voulez enregistrer avec le "+", puis écrire un message et cliquer sur "Commit". Vous pourrez ensuite faire "sync changes" pour envoyer vos commits.
+3. **Modifier le notebook** :  Si vous voulez ajouter / supprimer un fichier du notebook, [TODO: compléter]
+4. **Changer le hash** : Bien penser à recalculer le hash et à modifier le fichier.tex du chapitre associé. Pour ce faire, utilisez `bash content/contest/Hash.sh < content/<chapitre>/<code>.cpp` puis copiez la sortie et collez-le à l'emplacement du hash correspondant dans le fichier `<structure>.tex`.
+5. **Enregistrer les modifications** : Dans l'onglet "Source Control" (sur la barre latérale à gauche de l'écran), ajouter chaque fichier de la rubrique "Changes" que vous voulez enregistrer avec le "+", puis écrire un message et cliquer sur "Commit". Vous pourrez ensuite faire "sync changes" pour envoyer vos commits.
 
 Règles :
-- Utiliser des tabulations équivalentes à 2 espaces 
-  - Sur VS Code c'est 4 par défaut, vous pouvez le changer dans les paramètres.
-- ne pas écrire de ligne s'étalant sur plus de 65 colonnes. Sur VSCode vous pouvez vous assurer que vous ne dépassez pas :
-  - mettez le paramètre `Editor: Word Wrap Column` à 65
-  - mettez le paramètre `Editor: Word Wrap` à `Word Wrap Column`
-  - cochez `Editor: Word Wrap Indicator`
-  - vérifiez qu'aucune flèche n'apparaît à la fin d'une ligne
-- Pour le titre des fichiers, utiliser la convention UpperCamelCase pour les structures de donnée et les algorithmes, utiliser la convention lowerCamelCase pour le reste (template, rappels, formules, ...). Dans tous les cas, ne pas mettre d'espace dans un titre de fichier.
-- Commencez votre fichier par un commentaire précisant :
-  - Son hash (voir fichier hash.sh)
-  - Ce que fait votre code
-  - Comment s'en servir
-  - Quelle est sa complexité
-  - Toute autre information qui vous semble importante
-- Vous êtes encouragés à accompagner votre fichier d'un ou de plusieurs fichiers donnant des informations importantes qui ne sont pas directement utiles en contest (comment vous l'avez testé, quels choix d'implémentation, des pistes d'amélioration, des points qui vous laissent insatisfaits, etc). Pour le titre de ces fichiers complémentaires, utiliser le format filename_xxx, où xxx désigne le type d'information que vous apportez au fichier filename.
-- Toujours tester sérieusement un code avant de le push dans le main, ne pas commit un code buggé.
+- Pour le titre des fichiers, utiliser la convention UpperCamelCase pour les fichiers susceptibles de faire partie du notebook, utiliser la convention lowerCamelCase pour le reste. Dans tous les cas, ne pas mettre d'espace dans un titre de fichier.
+- Pour les fichiers de code : 
+  - Utiliser des tabulations équivalentes à 2 espaces 
+    - Sur VS Code c'est 4 par défaut, vous pouvez le changer dans les paramètres.
+  - ne pas écrire de ligne s'étalant sur plus de 65 colonnes. Sur VSCode vous pouvez vous assurer que vous ne dépassez pas :
+    - mettez le paramètre `Editor: Word Wrap Column` à 65
+    - mettez le paramètre `Editor: Word Wrap` à `Word Wrap Column`
+    - cochez `Editor: Word Wrap Indicator`
+    - vérifiez qu'aucune flèche n'apparaît à la fin d'une ligne
+  - Commencez votre fichier par un commentaire précisant :
+    - Ce que fait votre code
+    - Comment s'en servir
+    - Quelle est sa complexité
+    - Toute autre information qui vous semble importante
+  - Vous êtes encouragés à accompagner votre fichier d'un ou de plusieurs fichiers donnant des informations importantes qui ne sont pas directement utiles en contest (comment vous l'avez testé, quels choix d'implémentation, des pistes d'amélioration, des points qui vous laissent insatisfaits, etc). Pour le titre de ces fichiers complémentaires, utiliser le format filename-xxx, où xxx désigne le type d'information que vous apportez au fichier filename.
+  - Toujours tester sérieusement un code avant de le push dans le main, ne pas commit un code buggé.
+- Pour les fichiers de maths (les .tex présents dans chaque chapitre) : 
+  -  Pas de préambule (aucun `\documentclass`, `\usepackage`, `\begin{document}`, `\maketitle`, etc.)
+    - Si vous voulez ajouter un paquet ou une macro, faites le dans le préambule de `notebook.tex`
+  - Ne pas mettre de `\section`
+  - Si vous modifiez ou ajoutez un fichier de maths au notebook, vérifiez que ça ne dépasse pas de la colonne.
+  - Eviter les environnements flottants (`figure`, `table`, ...) qui se comportent mal dans `multicols*`. Si besoin, utiliser un `tabular` simple.

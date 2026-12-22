@@ -10,8 +10,8 @@
  * Si g n'est pas connexe, la taille de la sortie est différente de m+1
  * /!\ NON TESTE pour les chemins ni pour les graphes orientés
 **/
-vi euler_walk(int m, vector<vector<pii>> g, int s) {
-	vi tour;
+vi EulerWalk(int m, vector<vector<pii>> g, int s) {
+	vi walk;
 	vector<bool> seen(m);
 	function<void(int)> dfs = [&](int u) {
 		while (sz(g[u])) {
@@ -21,8 +21,8 @@ vi euler_walk(int m, vector<vector<pii>> g, int s) {
 			seen[i] = true;
 			dfs(v);	
 		}
-		tour.push_back(u);
+		walk.push_back(u);
 	};
 	dfs(s);
-	return tour;
+	return walk;
 }

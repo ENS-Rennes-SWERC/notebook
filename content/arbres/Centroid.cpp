@@ -1,7 +1,6 @@
-
-/** Décomposition en centroïdes
+/**
  * Statut : testé sur CSES
-**/
+*/
 struct Centroid{
 	vector<vector<int>> adj;
 	vector<int> subtree, peres;

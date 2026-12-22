@@ -2,9 +2,6 @@
  * Requêtes en O(\log^2 n)
  * Adapter les 3 premières lignes à l'utilisation souhaitée
  * Contrairement à la version 1D, f doit être commutative
- * Si f est non commutative et de la forme 
- * f(upper_left, upper_right, lower_left, lower_right), 
- * on peut utiliser un quad tree, en O(\sqrt n).
 **/
 struct SegmentTree2D {
 	using T = int;

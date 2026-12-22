@@ -1,9 +1,6 @@
-/** bits manipulation
- * Fonctions utiles pour manipuler les entiers bit à bit
- * ajouter ll à la fin pour passer un long long en argument 
-**/
-
 int x;
+
+// __builtin_functions, rajouter ll à la fin pour les long long
 __builtin_popcount(x); // nb de bits égaux à 1
 __builtin_parity(x); // popcount mod 2
 __builtin_clz(x); // numbre de leading zeroes
@@ -25,9 +22,8 @@ do {
 	// process subset b
 } while (b = (b-x) & x);
 
-// calculer le plus petit nombre supérieur à x avec autant de bits activés
-int c = x&-x;
-int r = x+c;
-int next = ((r^x) >> 2) / c;
-next |= r;
+// calculer le plus petit nombre supérieur à x avec autant de
+// bits activés
+int c = x&-x, r = x+c;
+int ne = r^x; ne >>= 2; ne /= c; ne |= r;
 

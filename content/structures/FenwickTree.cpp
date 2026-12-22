@@ -1,5 +1,6 @@
 /** Fenwick Tree
- * Dans les commentaires, le vecteur v représente le vecteur abstrait (0-indexed), et non le vecteur réel (1-indexed).
+ * Dans les commentaires, le vecteur v représente le vecteur
+ * abstrait (0-indexed), et non le vecteur réel (1-indexed).
 **/
 struct FenwickTree {
 	vector<ll> v;

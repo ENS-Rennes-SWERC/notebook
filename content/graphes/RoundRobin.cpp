@@ -1,15 +1,17 @@
 /** Algorithme Round-Robin / Algorithme du tourniquet
- * Etant donnés un entier q, renvoie un ensemble de matchings de cardinal
- * maximal dans le graphe complet à q sommets, tel que toute paire de sommets 
- * apparaisse dans un matching. Le nombre de matchings produits est minimal et
+ * Etant donnés un entier q, renvoie un ensemble de matchings de
+ * cardinal maximal dans le graphe complet à q sommets, 
+ * tel que toute paire de sommets apparaisse dans un matching.
+ * Le nombre de matchings produits est minimal et
  * vaut :
  * - Si q est pair : q-1 matchings parfaits.
- * - Si q est impair : q matchings, chacun avec un bye (sommet non matché).
+ * - Si q est impair : q matchings, chacun avec un bye (sommet 
+ * non matché).
  * Chaque paire apparaît exactement une fois.
  * Complexité : O(q^2)
  * Statut : testé sur Kattis
 **/
-vector<vector<pii>> round_robin(int q) {
+vector<vector<pii>> RoundRobin(int q) {
     int N = (q&1 ? q+1 : q); // on ajoute un sommet fictif si N est impair
     vi a(N);
 	for (int i = 0; i < N; i++) a[i] = i;
