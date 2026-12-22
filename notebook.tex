@@ -10,6 +10,10 @@
 % ---------- Paquets ----------
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
+% Police du code : Source Code Pro si elle est installée, sinon
+% police par défaut (pas d'erreur). Autres choix possibles :
+% inconsolata, DejaVuSansMono.
+\IfFileExists{sourcecodepro.sty}{\usepackage{sourcecodepro}}{}
 \usepackage[french]{babel}
 \usepackage[margin=0.8cm,top=1.3cm,bottom=1.2cm]{geometry}
 \usepackage{multicol}
@@ -28,10 +32,16 @@
 \setlength{\columnseprule}{0.2pt}
 \hypersetup{hidelinks}
 
+% ---------- Équipe ----------
+% Nom de l'équipe, affiché dans l'en-tête de chaque page.
+% Laisser vide ({}) pour ne rien afficher.
+\newcommand{\teamname}{Nom de l'équipe}
+
 % En-tête et pied de page (à adapter)
 \pagestyle{fancy}
 \fancyhf{}
-\lhead{\small SWERC -- ENS Rennes}
+\lhead{\small SWERC -- École Normale Supérieure de Rennes%
+  \ifstrempty{\teamname}{}{ -- \teamname}}
 \rhead{\small\leftmark}
 \cfoot{\small\thepage}
 \renewcommand{\headrulewidth}{0.2pt}
@@ -69,7 +79,7 @@
   extendedchars=true,
   literate={é}{{\'e}}1 {è}{{\`e}}1 {ê}{{\^e}}1 {à}{{\`a}}1
            {ç}{{\c c}}1 {ù}{{\`u}}1 {î}{{\^i}}1 {ô}{{\^o}}1
-           {É}{{\'E}}1 {ï}{{\¨i}}1,
+           {É}{{\'E}}1 {ï}{{\"i}}1,
 }
 \lstset{style=cpp}
 

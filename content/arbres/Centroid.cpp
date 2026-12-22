@@ -1,4 +1,4 @@
-/**
+/** Décomposition en centroïdes
  * Statut : testé sur CSES
 */
 struct Centroid {
