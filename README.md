@@ -3,6 +3,7 @@ Fiche de pompe pour le SWERC
 
 ## Contribuer 
 Les points 1,2 et 5 s'addressent à ceux qui ne se sentent pas familiers avec git.
+0. Demandez le rôle de contributeur à un administrateur (le président du club d'algorithmie en fait normalement partie) si vous ne l'avez pas encore.
 1. **Cloner** : Ouvrir VS Code et faire `Ctrl+Maj+P` puis "Git: Clone" -> "Clone from GitHub" et se connecter sur la page navigateur qui s'ouvre.
 2. **Créer une branche** (facultatif) : Si vous voulez modifier un fichier, il est conseillé de le faire dans une branche à part pour qu'il soit plus simple de revenir en arrière si besoin. Pour ce faire, cliquez sur le nom de la branche (en bas à gauche de l'écran) puis sur "Create new branch...".
 3. **Modifier le notebook** :
