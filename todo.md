@@ -1,4 +1,7 @@
 # TODO
+- Faire des diapos clean en typst pour les 10 premières scéances destinées aux 1A.
+- Faire un pdf style cp handbook qu'on complètera au fur et à mesure pour compléter les scéances théoriques (ne pas y mettre de code, si besoin compléter le notebook).
+- Eventuellement faire un répertoire d'exercices pour compléter le handbook.
 - rajouter les algos du kactl qu'on connaît.
 - rajouter les algos ci-dessous (faire des scéances sur ceux qu'on connaît pas).
 - ajouter des fichiers complémentaires et améliorer les commentaires des fichiers déjà présents.
